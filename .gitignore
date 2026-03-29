@@ -1,0 +1,32 @@
+# Dependencies
+site/node_modules/
+siteElena/node_modules/
+
+# Next.js
+site/.next/
+site/out/
+siteElena/.next/
+
+# Build
+site/build/
+
+# Env files
+.env*
+!.env.example
+!site/.env.example
+
+# OS
+.DS_Store
+
+# Debug
+npm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# Vercel
+.vercel
+
+# Claude plans
+.claude/plans/
